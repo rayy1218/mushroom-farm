@@ -1,0 +1,49 @@
+﻿date,type,category,what,room,run started,source,amount
+2026-10-01,cost,Equipment written off,Insulated container (used),Container 1,,equipment register,58.33
+2026-10-01,bought,Other,Plastic bags,The farm,,Inventory,90.00
+2026-10-02,cost,Equipment written off,Aircon 1.5 hp,Container 3,,equipment register,27.50
+2026-10-02,cost,Equipment written off,Ultrasonic humidifier,Room 1,,equipment register,21.66
+2026-10-03,cost,Equipment written off,Exhaust and circulation fans,The farm,,equipment register,11.25
+2026-10-03,cost,Equipment written off,Steel racks,Container 2,,equipment register,18.75
+2026-10-04,bought,Other,Sawdust,The farm,,Inventory,150.00
+2026-10-04,bought,Other,Rice bran,The farm,,Inventory,180.00
+2026-10-05,cost,Equipment written off,Chest chiller for the picked mushrooms,The farm,,equipment register,18.33
+2026-10-05,bought,Other,Bleach,The farm,,Inventory,56.00
+2026-10-05,bought,Packaging,Punnet trays,The farm,,Inventory,135.00
+2026-10-12,cost,Other,Bleach,Room 1,,Inventory,4.20
+2026-10-16,income,Sales,Lion's mane 5.5 kg,Room 1,2026-10-16,Sales,214.50
+2026-10-16,bought,Blocks,950 blocks,Room 1,,Batches,1900.00
+2026-10-17,cost,Blocks,950 blocks,Room 1,2026-10-16,Batches,1900.00
+2026-10-17,income,Sales,Lion's mane 2.05 kg,Room 1,2026-10-16,Sales,65.60
+2026-10-18,income,Sales,Lion's mane 36.5 kg,Room 1,2026-10-16,Sales,1168.00
+2026-10-19,cost,Transport,Lorry for the block delivery,The farm,,entered,180.00
+2026-10-19,income,Sales,Lion's mane 43.5 kg,Room 1,2026-10-16,Sales,1522.50
+2026-10-20,cost,Other,Bleach,Container 3,,Inventory,5.60
+2026-10-21,income,Sales,Lion's mane 38.55 kg,Room 1,2026-10-16,Sales,1464.90
+2026-10-23,income,Sales,Lion's mane 5 kg,Room 1,2026-10-16,Sales,195.00
+2026-10-24,cost,Repairs,Humidifier float valve,Room 1,2026-10-16,entered,85.00
+2026-10-24,income,Sales,Lion's mane 6.25 kg,Room 1,2026-10-16,Sales,200.00
+2026-10-25,cost,Packaging,Punnet trays,The farm,,Inventory,21.60
+2026-10-28,cost,Other,"Gloves, masks and cleaning cloths",The farm,,entered,64.50
+2026-10-28,income,Sales,Pink oyster 3.4 kg,Container 2,2026-10-28,Sales,59.50
+2026-10-28,bought,Blocks,600 blocks,Container 2,,Batches,780.00
+2026-10-28,bought,Blocks,1200 blocks,Container 3,,Batches,1320.00
+2026-10-29,cost,Blocks,600 blocks,Container 2,2026-10-28,Batches,780.00
+2026-10-29,cost,Blocks,1200 blocks,Container 3,2026-10-28,Batches,1320.00
+2026-10-29,cost,Blocks,600 blocks,Container 1,2026-10-28,Batches,1593.05
+2026-10-30,income,Sales,Pink oyster 5 kg,Container 2,2026-10-28,Sales,90.00
+2026-10-30,income,Sales,Black jelly (wood ear) 4.5 kg,Container 3,2026-10-28,Sales,69.75
+2026-10-31,cost,Utilities,"Unmeasured electricity, bill of 3 Nov",The farm,,bill − measured,226.20
+2026-10-31,cost,Utilities,"Unmeasured water, bill of 3 Nov",The farm,,bill − measured,57.83
+2026-10-31,cost,Other,Bleach,Container 1,2026-10-28,Inventory,4.20
+2026-10-31,income,Sales,Pink oyster 20.05 kg,Container 2,2026-10-28,Sales,290.73
+2026-10-31,income,Sales,Black jelly (wood ear) 17 kg,Container 3,2026-10-28,Sales,221.00
+,cost,Utilities,Electricity · measured 1–31 Oct,Container 1,2026-10-28,measured,4.13
+,cost,Utilities,Water 1–31 Oct,Container 1,2026-10-28,measured,0.02
+,cost,Utilities,Electricity · measured 1–31 Oct,Container 2,2026-10-28,measured,3.69
+,cost,Utilities,Water 1–31 Oct,Container 2,2026-10-28,measured,0.02
+,cost,Utilities,Electricity · measured 1–31 Oct,Container 3,2026-10-28,measured,5.01
+,cost,Utilities,Water 1–31 Oct,Container 3,2026-10-28,measured,0.04
+,cost,Utilities,Electricity · measured 1–31 Oct,Room 1,2026-10-16,measured,30.57
+,cost,Utilities,Electricity · estimated 1–31 Oct,Room 1,2026-10-16,estimated,16.80
+,cost,Utilities,Water 1–31 Oct,Room 1,2026-10-16,measured,0.29

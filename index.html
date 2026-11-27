@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en" data-booting>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Overview · Mushroom farm</title>
+  <meta name="description" content="A demo of the mushroom farm app: room climate, tasks, harvest and business pages, on a recording of a simulated farm.">
+  <script>try{var t=localStorage.getItem('farm.theme');document.documentElement.dataset.theme=t==='light'?'light':'dark';}catch(e){document.documentElement.dataset.theme='dark';}</script>
+  <meta name="theme-color" content="#15181c">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="mimic.css">
+  <link rel="stylesheet" href="demo.css">
+  <script src="demo-config.js"></script>
+  <script src="demo.js"></script>
+  <script type="module" src="boot.js"></script>
+</head>
+<body>
+<a class="skip" href="#view" data-skip>Skip to content</a>
+<div class="app">
+  <!-- One bar on top (owner, 2026-10-26: no side bar; 2026-10-28: Overview and Settings as links, the alarm count its own
+       button, the Rooms list folded into the Overview; 2026-11-04: Harvest between Calendar and Overview; 2026-11-05: Business, the four business pages, after Harvest). -->
+  <header class="topbar">
+    <a class="brand brand-top" href="#/overview" aria-label="Mushroom farm: Overview"><span class="brand-mark" aria-hidden="true"></span><span class="brand-text"><strong>Mushroom farm</strong><small>Climate and harvest</small></span></a>
+    <a class="top-alarm" href="#/overview" data-alarm-button hidden><svg class="ico" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0112 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 003.4 0"/></svg><span class="sr-only">Alarms: </span><span data-badge></span></a>
+    <span class="live-mark" data-live="off" role="status"><span class="live-dot" aria-hidden="true"></span><span data-live-text>Not live</span></span>
+    <button type="button" class="theme-btn" aria-label="Switch colour theme"></button>
+    <nav class="top-nav" aria-label="Main">
+    <a class="top-link" href="#/today" data-nav="today" aria-label="Today"><svg class="ico" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="17" rx="2"/><path d="M8 2v4M16 2v4M8.5 13l2.5 2.5L15.5 11"/></svg><span>Today</span><span class="top-count" data-today-count hidden></span></a>
+    <a class="top-link" href="#/calendar" data-nav="calendar" aria-label="Calendar"><svg class="ico" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M8 2v4M16 2v4M3 9h18M7.5 13h1M11.5 13h1M15.5 13h1M7.5 17h1M11.5 17h1"/></svg><span>Calendar</span></a>
+    <a class="top-link" href="#/harvest" data-nav="harvest" aria-label="Harvest"><svg class="ico" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10h18l-2 10H5L3 10z"/><path d="M7 10a5 5 0 0110 0"/><path d="M9.5 13.5v3M14.5 13.5v3"/></svg><span>Harvest</span></a>
+    <a class="top-link" href="#/business" data-nav="business" aria-label="Business"><svg class="ico" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5.5A1.5 1.5 0 0110.5 4h3A1.5 1.5 0 0115 5.5V7"/><path d="M3 12.5h18"/><path d="M10.5 12.5v2h3v-2"/></svg><span>Business</span></a>
+    <a class="top-link" href="#/overview" data-nav="overview" aria-label="Overview"><svg class="ico" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="9" rx="1"/><rect x="14" y="3" width="7" height="5" rx="1"/><rect x="14" y="12" width="7" height="9" rx="1"/><rect x="3" y="16" width="7" height="5" rx="1"/></svg><span>Overview</span></a>
+    <a class="top-link" href="#/settings" data-nav="settings" aria-label="Settings" data-owner-only><svg class="ico" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 00.3 1.8l.1.1a2 2 0 11-2.8 2.8l-.1-.1a1.7 1.7 0 00-1.8-.3 1.7 1.7 0 00-1 1.5V21a2 2 0 11-4 0v-.1a1.7 1.7 0 00-1.1-1.5 1.7 1.7 0 00-1.8.3l-.1.1a2 2 0 11-2.8-2.8l.1-.1a1.7 1.7 0 00.3-1.8 1.7 1.7 0 00-1.5-1H3a2 2 0 110-4h.1a1.7 1.7 0 001.5-1.1 1.7 1.7 0 00-.3-1.8l-.1-.1a2 2 0 112.8-2.8l.1.1a1.7 1.7 0 001.8.3H9a1.7 1.7 0 001-1.5V3a2 2 0 114 0v.1a1.7 1.7 0 001 1.5 1.7 1.7 0 001.8-.3l.1-.1a2 2 0 112.8 2.8l-.1.1a1.7 1.7 0 00-.3 1.8V9a1.7 1.7 0 001.5 1H21a2 2 0 110 4h-.1a1.7 1.7 0 00-1.5 1z"/></svg><span>Settings</span></a>
+    </nav>
+    <!-- ---- Login ---- the name signed in and Sign out (spec 2026-11-06-login-design.md 5): the full name on a desk, the first name
+         (cut at 8 ch) beside the icon below 1100 px, its initial where even that has no room (styles.css) -->
+    <button type="button" class="top-link top-signout" data-signout aria-label="Sign out"><svg class="ico" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H5a2 2 0 01-2-2V5a2 2 0 012-2h4"/><path d="M16 17l5-5-5-5M21 12H9"/></svg><span class="top-me" data-me-name></span><span class="top-me-short" data-me-first></span><span class="top-me-initial" data-me-initial></span><span class="sr-only">: </span><span class="top-signout-word">Sign out</span></button>
+  </header>
+  <!-- ---- Login ---- a Sign out that failed: a line under the bar (app.js puts it in), not an alert; the live region is always
+       there, empty and taking no room, so its words are read out -->
+  <div class="top-note" role="status" data-signout-note></div>
+  <main id="view" tabindex="-1"></main>
+</div>
+
+<dialog id="room-dialog" aria-labelledby="room-title">
+  <form id="room-form" novalidate>
+    <h2 id="room-title">Add room</h2>
+    <p class="form-error" id="form-error" role="alert" tabindex="-1" hidden></p>
+    <!-- Every field, built by room-dialog.js from web/room-fields.js (the same as the room page's two tabs). -->
+    <div id="room-fields"></div>
+    <div class="actions">
+      <button type="button" id="cancel">Cancel</button>
+      <button type="submit" class="primary" id="save">Add room</button>
+    </div>
+  </form>
+</dialog>
+
+<dialog id="delete-dialog" aria-labelledby="delete-title">
+  <form method="dialog">
+    <h2 id="delete-title">Delete room</h2>
+    <p id="delete-text"></p>
+    <div class="actions">
+      <button value="cancel">Cancel</button>
+      <button value="delete" class="danger">Delete</button>
+    </div>
+  </form>
+</dialog>
+
+<!-- When the page's modules could not load (the network dropped while loading), say so instead of a blank page (critique 2026-10-28). -->
+<div class="load-fail" id="load-fail" role="alert" hidden>
+  <p>Couldn't load the farm app. Check the connection to the farm computer.</p>
+  <button type="button" class="primary" id="load-fail-reload">Reload</button>
+</div>
+<script>setTimeout(function(){if(window.farmReady||window.farmBooting)return;var f=document.getElementById('load-fail');f.hidden=false;document.getElementById('load-fail-reload').addEventListener('click',function(){location.reload();});},8000);</script>
+</body>
+</html>

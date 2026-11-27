@@ -1,0 +1,1 @@
+{"entries":[{"id":50,"at":1794035409209,"by":"Farah","role":"owner","kind":"harvest","rowId":23,"action":"add","before":null,"after":{"id":23,"roomId":3,"runId":3,"crop":"pink","stage":"rest","flush":1,"blocks":600,"kg":9.6,"pickedAt":1793405100000,"worker":"Farah","taskId":null,"roomName":"Container 2"},"reason":null}],"before":false,"since":1794035408804}

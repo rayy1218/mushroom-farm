@@ -1,0 +1,1 @@
+[{"id":54,"roomId":1,"roomName":"Room 1","key":"exchangeTooSmall","level":"warning","text":"Air exchange too small: 3 exchanges in a row stopped at the 3 min limit before CO₂ fell to the stop point (700 ppm)","raisedAt":1793972645128,"clearedAt":null,"ackedAt":null,"ackedBy":null}]

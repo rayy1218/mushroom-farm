@@ -1,0 +1,5 @@
+﻿received,crop,kind,supplier,strain,spawn batch,delivery note,blocks,lost,price per block,room,run started,placed,block kg,water %,note,mixed,recipe
+2026-10-16,Lion's mane,bought,Block supplier,LM-2,,DN-2401,950,0,2,Room 1,2026-10-16,2026-10-17,2,60,Ready-to-fruit blocks.,,
+2026-10-28,Pink oyster,bought,Block supplier,PO-1,,DN-2403,600,0,1.3,Container 2,2026-10-28,2026-10-29,1.2,58,Ready-to-fruit blocks.,,
+2026-10-28,Black jelly (wood ear),bought,Block supplier,WE-3,,DN-2404,1200,0,1.1,Container 3,2026-10-28,2026-10-29,1.3,60,Ready-to-fruit blocks.,,
+2026-10-28,Grey oyster,made,,,,,600,0,2.6551,Container 1,2026-10-28,2026-10-29,2.3,60,Made on the farm from the standard oyster mix.,2026-10-28,Standard oyster (estimate)

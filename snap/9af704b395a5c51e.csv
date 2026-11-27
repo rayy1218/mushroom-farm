@@ -1,0 +1,40 @@
+﻿date,type,category,what,room,run started,source,amount
+2026-11-01,cost,Rent,Rent of the site,The farm,,entered,900.00
+2026-11-01,cost,Equipment written off,Insulated container (used),Container 1,2026-10-28,equipment register,58.33
+2026-11-01,income,Sales,Black jelly (wood ear) 32 kg,Container 3,2026-10-28,Sales,416.00
+2026-11-02,cost,Repairs,New door seal,Container 1,2026-10-28,entered,120.00
+2026-11-02,cost,Equipment written off,Aircon 1.5 hp,Container 3,2026-10-28,equipment register,27.50
+2026-11-02,cost,Equipment written off,Ultrasonic humidifier,Room 1,2026-10-16,equipment register,21.66
+2026-11-02,income,Sales,Lion's mane 5.75 kg,Room 1,2026-10-16,Sales,201.25
+2026-11-02,income,Sales,Pink oyster 29.5 kg,Container 2,2026-10-28,Sales,472.00
+2026-11-02,income,Sales,Black jelly (wood ear) 30.2 kg,Container 3,2026-10-28,Sales,422.80
+2026-11-02,income,Sales,Grey oyster 13.6 kg,Container 1,2026-10-28,Sales,163.20
+2026-11-03,cost,Utilities,Internet,The farm,,entered,89.00
+2026-11-03,cost,Equipment written off,Exhaust and circulation fans,The farm,,equipment register,11.25
+2026-11-03,cost,Equipment written off,Steel racks,Container 2,2026-10-28,equipment register,18.75
+2026-11-04,cost,Packaging,"Punnets, film and labels",The farm,,entered,160.00
+2026-11-04,cost,Packaging,Punnet trays,The farm,,Inventory,16.20
+2026-11-04,income,Sales,Lion's mane 16.35 kg,Room 1,2026-10-16,Sales,621.30
+2026-11-04,income,Sales,Pink oyster 2.9 kg,Container 2,2026-10-28,Sales,50.75
+2026-11-04,income,Sales,Black jelly (wood ear) 19.8 kg,Container 3,2026-10-28,Sales,297.00
+2026-11-04,income,Sales,Grey oyster 42.4 kg,Container 1,2026-10-28,Sales,551.20
+2026-11-05,cost,Transport,Fuel for the deliveries,The farm,,entered,220.00
+2026-11-05,cost,Equipment written off,Chest chiller for the picked mushrooms,The farm,,equipment register,18.33
+2026-11-05,income,Sales,Lion's mane 10 kg,,2026-10-16,Sales,550.00
+2026-11-06,cost,Other,Scale check,The farm,,entered,45.00
+2026-11-06,income,Sales,Lion's mane 4.5 kg,Room 1,2026-10-16,Sales,175.50
+2026-11-06,income,Sales,Grey oyster 5 kg,Container 1,2026-10-28,Sales,67.50
+2026-11-06,income,Sales,Lion's mane 27 kg,Room 1,2026-10-16,Sales,864.00
+2026-11-07,cost,Labour,Aiman · Wages,The farm,,entered,1500.00
+2026-11-07,cost,Labour,Mei Ling · Wages,The farm,,entered,1300.00
+2026-11-07,cost,Labour,"Kumar · Wages, part-time",The farm,,entered,700.00
+2026-11-07,income,Sales,Lion's mane 17.95 kg,Room 1,2026-10-16,Sales,574.40
+2026-11-07,income,Sales,Grey oyster 27.95 kg,Container 1,2026-10-28,Sales,307.45
+,cost,Utilities,Electricity · measured 1–7 Nov,Container 1,2026-10-28,measured,9.69
+,cost,Utilities,Water 1–7 Nov,Container 1,2026-10-28,measured,0.02
+,cost,Utilities,Electricity · measured 1–7 Nov,Container 2,2026-10-28,measured,8.22
+,cost,Utilities,Water 1–7 Nov,Container 2,2026-10-28,measured,0.01
+,cost,Utilities,Electricity · measured 1–7 Nov,Container 3,2026-10-28,measured,11.55
+,cost,Utilities,Water 1–7 Nov,Container 3,2026-10-28,measured,0.01
+,cost,Utilities,Electricity · measured 1–7 Nov,Room 1,2026-10-16,measured,18.50
+,cost,Utilities,Water 1–7 Nov,Room 1,2026-10-16,measured,0.14
