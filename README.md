@@ -132,7 +132,7 @@ npm run device    # the device simulator: http://localhost:8090
 npm start         # the farm app:         http://localhost:8080
 ```
 
-Make the first owner. Nobody can sign in until you do. It asks for the password twice and does not show it (14 characters or more).
+Make the first owner. Nobody can sign in until you do. It asks for the password twice and does not show it (8 characters or more).
 
 ```bash
 npm run owner -- "<name>"

@@ -45,11 +45,11 @@ test('Set PIN: a worker\'s 6 digits; then they can sign in', async (t) => {
   assert.equal((await call('POST', '/api/workers/9999/secret', { secret: '482913' }, owner)).status, 404);
 });
 
-test("Set password: an owner's 14 characters or more, not with their name", async (t) => {
+test("Set password: an owner's 8 characters or more, not with their name", async (t) => {
   const { call, ali, owner } = await farm(t);
   await call('PUT', `/api/workers/${ali}/role`, { role: 'owner' }, owner); // not your own row: that is Change password
   assert.deepEqual((await call('POST', `/api/workers/${ali}/secret`, { secret: '482913' }, owner)).body,
-    { error: 'Use at least 14 characters, for example four random words', field: 'secret' });
+    { error: 'Use at least 8 characters', field: 'secret' });
   assert.deepEqual((await call('POST', `/api/workers/${ali}/secret`, { secret: 'blue otter ALI cello' }, owner)).body,
     { error: 'Pick a password that is harder to guess (no names, farm words or a word with a year)', field: 'secret' });
   assert.equal((await call('POST', `/api/workers/${ali}/secret`, { secret: 'blue otter cello moss' }, owner)).status, 200);

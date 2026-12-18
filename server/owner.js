@@ -79,7 +79,7 @@ function passwordReader() {
   }
   const keys = { text: '', esc: '', cr: false };
   return {
-    first: () => askHidden('Password (14 characters or more, for example four random words): ', keys),
+    first: () => askHidden('Password (8 characters or more): ', keys),
     second: () => askHidden('Again: ', keys),
   };
 }

@@ -35,16 +35,16 @@ test('a PIN is 6 digits, and not a common one: one digit, pairs and triples, run
   }
 });
 
-const SHORT = 'Use at least 14 characters, for example four random words';
+const SHORT = 'Use at least 8 characters';
 const GUESSABLE = 'Pick a password that is harder to guess (no names, farm words or a word with a year)';
 
-test("an owner's password: 14 to 200 characters, no names, farm words, common words or a word with a year, 6 different characters", () => {
+test("an owner's password: 8 to 200 characters, no names, farm words, common words or a word with a year, 6 different characters", () => {
   for (const ok of ['blue otter cello moss', 'Tangerine-Volcano-Ditch-9', 'k3#Lq9!zP0v&Wm', 'correct horse battery staple']) {
     assert.equal(passwordError(ok, { name: 'Ray Tham' }), null, ok);
   }
-  assert.equal(passwordError('blue otter cel'), null, '14 characters');
-  assert.equal(passwordError('blue otter ce'), SHORT, '13 characters');
-  assert.equal(passwordError('e\u0301'.repeat(13)), SHORT); // 26 code points, 13 characters once normalized
+  assert.equal(passwordError('blue ott'), null, '8 characters');
+  assert.equal(passwordError('blue ot'), SHORT, '7 characters');
+  assert.equal(passwordError('e\u0301'.repeat(7)), SHORT); // 14 code points, 7 characters once normalized
   assert.equal(passwordError(null), SHORT);
   assert.equal(passwordError('a'.repeat(201)), 'The password must be at most 200 characters');
   const guessable = [

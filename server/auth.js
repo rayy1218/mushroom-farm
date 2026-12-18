@@ -62,14 +62,14 @@ export function pinError(pin) {
 
 const GUESSABLE_PARTS = ['mushroom', 'farm', 'password', 'qwerty', 'letmein', '123456', 'abcdef'];
 
-// An owner's password (the owner signs in from anywhere: Funnel): 14 to 200 characters; not holding the person's name (or
+// An owner's password (the owner signs in from anywhere: Funnel): 8 to 200 characters; not holding the person's name (or
 // a word of it of 3 letters or more), a farm word or a common one; not one word with digits (a year) and symbols; 6
 // different characters or more. Checked where a password is set (accounts-api.js, changePassword, owner.js); passwords
 // set before these rules are not checked again. name: the owner's. → the error, or null.
 export function passwordError(password, { name = '' } = {}) {
   const text = typeof password === 'string' ? password.normalize('NFC') : '';
   const chars = [...text];
-  if (chars.length < 14) return 'Use at least 14 characters, for example four random words';
+  if (chars.length < 8) return 'Use at least 8 characters';
   if (chars.length > 200) return 'The password must be at most 200 characters';
   const lower = text.toLowerCase();
   const whole = String(name ?? '').normalize('NFC').toLowerCase().trim();
@@ -128,7 +128,7 @@ export function fromTailnet(req) {
 // LOCK: wrong tries in a row at one account from one address (addressKey) lock the account for that address only (a
 // stranger cannot lock the owner or a worker out from elsewhere). DAILY: a worker's wrong tries in 24 hours from any
 // addresses, after which the account is locked until the owner's Unlock (a 6-digit PIN is not tried slowly for days), with
-// a warning note at `warn`; an owner has none (a 14+ character password; a daily lock would let a stranger lock the owner
+// a warning note at `warn`; an owner has none (an 8+ character password that is hard to guess; a daily lock would let a stranger lock the owner
 // out). ADDRESS_LIMIT: an address's tries at any accounts. INTERNET: the tries from the internet (not fromTailnet) at all
 // accounts, checked, in 15 minutes, and the scrypt checks they may hold at once (the rest of MAX_CHECKING is the tailnet's).
 export const LOCK = { tries: 5, ms: 15 * 60_000 };

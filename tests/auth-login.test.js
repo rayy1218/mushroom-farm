@@ -312,7 +312,7 @@ test("an owner's own password: the current one needed; the next one checked; oth
   assert.deepEqual(await auth.changePassword(req(), me, { current: 'wrong', next: 'blue otter cello moss' }),
     { status: 400, body: { error: 'That password is not right', field: 'current' } });
   assert.deepEqual(await auth.changePassword(req(), me, { current: 'long enough password', next: 'short' }),
-    { status: 400, body: { error: 'Use at least 14 characters, for example four random words', field: 'next' } });
+    { status: 400, body: { error: 'Use at least 8 characters', field: 'next' } });
   assert.deepEqual(await auth.changePassword(req(), me, { current: 'long enough password', next: 'blue otter Ray cello' }),
     { status: 400, body: { error: 'Pick a password that is harder to guess (no names, farm words or a word with a year)', field: 'next' } }, 'their name');
   const r = await auth.changePassword(req(), me, { current: 'long enough password', next: 'blue otter cello moss' });

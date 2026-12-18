@@ -16,7 +16,7 @@ const SCRIPT = fileURLToPath(new URL('../server/owner.js', import.meta.url));
 test('setOwnerPassword: checks the name and the password, then sets the owner', async () => {
   const db = openDb(':memory:');
   assert.deepEqual(await setOwnerPassword(db, '  ', 'blue otter cello moss'), { error: 'Give a name of 1 to 40 characters' });
-  assert.deepEqual(await setOwnerPassword(db, 'Ray', 'short'), { error: 'Use at least 14 characters, for example four random words' });
+  assert.deepEqual(await setOwnerPassword(db, 'Ray', 'short'), { error: 'Use at least 8 characters' });
   const { id } = await setOwnerPassword(db, ' Ray ', 'blue otter cello moss');
   assert.equal(db.account(id).name, 'Ray');
   assert.equal(await checkSecret('blue otter cello moss', db.account(id).secretHash), true);
@@ -55,7 +55,7 @@ test('the script: no name, a bad name or a short password stop before anything i
   assert.match(long.stderr, /Give a name of 1 to 40 characters/);
   const short = runScript(['Ray'], 'short\nshort\n', file);
   assert.equal(short.status, 1);
-  assert.match(short.stderr, /Use at least 14 characters, for example four random words/);
+  assert.match(short.stderr, /Use at least 8 characters/);
   assert.equal(existsSync(file), false);
 });
 
